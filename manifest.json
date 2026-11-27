@@ -1,0 +1,19 @@
+{
+  "name": "ديلر مصر للتوريدات والتركيبات",
+  "short_name": "ديلر مصر",
+  "description": "النظام الإداري والميداني المتكامل — يعمل أوفلاين وعلى الموبايل والكمبيوتر",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#090d14",
+  "theme_color": "#0b0f17",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%230b0f17'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='220' fill='%23f5c451' font-family='sans-serif' font-weight='bold'%3EDM%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
